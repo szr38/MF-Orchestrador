@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MF Movies Platform</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="shell__header">
+        <div class="shell__brand">
+          <span class="shell__logo" aria-hidden="true">🎬</span>
+          <div>
+            <h1 class="shell__title">MF Movies Platform</h1>
+            <p class="shell__subtitle">Orquestador de microfrontends</p>
+          </div>
+        </div>
+        <nav class="shell__nav" aria-label="Navegación principal">
+          <a href="/catalog/movies" class="shell__nav-link">Catálogo</a>
+          <a href="/explore/" class="shell__nav-link">Explorar</a>
+          <a href="/vue/watchlist" class="shell__nav-link">Watchlist</a>
+        </nav>
+      </header>
+
+      <main class="shell__main">
+        <section class="hero">
+          <h2 class="hero__title">Tres frameworks, una experiencia unificada</h2>
+          <p class="hero__text">
+            Navega entre microfrontends independientes — Angular, React y Vue —
+            integrados mediante un shell con enrutamiento por proxy.
+          </p>
+        </section>
+
+        <section class="cards" aria-label="Microfrontends disponibles">
+          <a href="/catalog/movies" class="card card--angular">
+            <span class="card__badge">Angular 21</span>
+            <h3 class="card__title">Catálogo TMDB</h3>
+            <p class="card__desc">
+              Explora películas populares, en cartelera, próximos estrenos y búsqueda avanzada por género.
+            </p>
+            <span class="card__cta">Ir al catálogo →</span>
+          </a>
+
+          <a href="/explore/" class="card card--react">
+            <span class="card__badge">React 19</span>
+            <h3 class="card__title">Detalle de películas</h3>
+            <p class="card__desc">
+              Ficha completa de películas y actores con TanStack Query, reseñas y watchlist local.
+            </p>
+            <span class="card__cta">Explorar detalles →</span>
+          </a>
+
+          <a href="/vue/watchlist" class="card card--vue">
+            <span class="card__badge">Vue 3</span>
+            <h3 class="card__title">Watchlist personal</h3>
+            <p class="card__desc">
+              Gestiona tu lista con autenticación, estados, valoraciones y dashboard analítico.
+            </p>
+            <span class="card__cta">Ver watchlist →</span>
+          </a>
+        </section>
+
+        <section class="flow">
+          <h3 class="flow__title">Flujo integrado</h3>
+          <ol class="flow__steps">
+            <li><strong>Catálogo</strong> — descubre películas en Angular</li>
+            <li><strong>Detalle</strong> — haz clic en una película para ver ficha en React</li>
+            <li><strong>Watchlist</strong> — guarda y organiza tus favoritas en Vue</li>
+          </ol>
+        </section>
+      </main>
+
+      <footer class="shell__footer">
+        <p>MF-Orchestrator · Angular + React + Vue · Powered by TMDB</p>
+      </footer>
+    </div>
+  </body>
+</html>
